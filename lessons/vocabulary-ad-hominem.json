@@ -1,0 +1,746 @@
+{
+  "id": "vocabulary-ad-hominem",
+  "title": "Faultless Vocabulary Instruction: 'Ad hominem'",
+  "description": "A vocabulary lesson teaching the word 'ad hominem' using structural precision methods.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of gestures and actions"
+  ],
+  "correctionProcedure": "Remember: An ad hominem is an attack on the person instead of the argument. Let's practice the gesture: Dismiss the argument, then point at the person.",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today, we're going to learn a new term from a book called 'A Student's Guide to Debate Club'. Listen to this sentence from the book.",
+      "expectedResponse": "Student is listening.",
+      "responseType": "none",
+      "keywords": [
+        "ad hominem",
+        "source"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "note": "Introduce the context for the new vocabulary word.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Source: A Student's Guide to Debate Club",
+          "subtitle": "Listen to the sentence."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "The sentence is: 'Instead of addressing my points about the school's recycling program, my opponent resorted to an ad hominem attack, claiming I was 'too disorganized' to have a valid opinion.' The term we are learning is 'ad hominem'. By the end of this lesson, you will know exactly what an ad hominem is.",
+      "expectedResponse": "Student understands the goal.",
+      "responseType": "none",
+      "keywords": [
+        "ad hominem",
+        "goal"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": false,
+      "note": "Clearly state the target word and the lesson objective.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "...my opponent resorted to an ad hominem attack...",
+          "subtitle": "Our new term is ad hominem."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "An ad hominem is a logical fallacy where someone attacks the person making an argument instead of addressing the actual argument itself. Say the definition with me.",
+      "expectedResponse": "An ad hominem is a logical fallacy where someone attacks the person making an argument instead of addressing the actual argument itself.",
+      "responseType": "exact",
+      "keywords": [
+        "definition",
+        "ad hominem",
+        "attack"
+      ],
+      "action": "Repeat the definition",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Introduce the core definition.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Ad hominem: An attack on the person making an argument instead of addressing the argument itself.",
+          "subtitle": "This is a type of logical fallacy."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "For something to be an ad hominem, two things must be true. First, there is an attack on the person. Second, that attack is used instead of addressing the argument. Both parts have to be there: an attack on the person, AND it's used instead of addressing the argument.",
+      "expectedResponse": "Student understands the two-part rule.",
+      "responseType": "none",
+      "keywords": [
+        "rule",
+        "attack",
+        "instead of"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Break down the concept into a clear, two-part rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Rule: A + B",
+          "subtitle": "A: Attack on the Person\nB: Instead of Addressing the Argument"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Watch me do the gesture for ad hominem. It shows both parts. First, I present the argument. (Hold one hand out, palm up). Then, I push the argument aside (Use other hand to push first hand away) and point at the person (Use second hand to point accusingly). Your turn. Show me the gesture.",
+      "expectedResponse": "Student performs the three-part gesture correctly.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "attack",
+        "argument"
+      ],
+      "action": "Perform the gesture",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": false,
+      "note": "Teach the kinesthetic representation of the concept.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Gesture: Ad hominem",
+          "subtitle": "1. Present argument (palm up)\n2. Push argument aside\n3. Point at person"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "Let's look at some examples. Listen. 'Instead of addressing my points about the school's recycling program, my opponent resorted to an ad hominem attack, claiming I was 'too disorganized' to have a valid opinion.' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "example",
+        "disorganized"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "First positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 1: My opponent claimed I was 'too disorganized' to have a valid opinion on recycling.",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Yes. It attacks the person by calling them 'disorganized,' and it's used instead of addressing the points about the recycling program. This is an example of an ad hominem attack.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "attack",
+        "instead of",
+        "yes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm and explain why it fits the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "YES. This is an ad hominem attack.",
+          "subtitle": "A (Attack): Yes, calls the person 'disorganized'.\nB (Instead of Argument): Yes, ignores the recycling points."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Listen to this one. 'During a debate on economic policy, Senator Smith argued that Senator Jones's tax plan couldn't possibly work because Senator Jones had been through a messy divorce.' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "example",
+        "divorce",
+        "senator"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Second positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 2: He said the tax plan won't work because the other senator had a messy divorce.",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "Yes. It attacks the person by bringing up their divorce, and it's used instead of addressing the actual tax plan. This is an example of an ad hominem attack.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "attack",
+        "instead of",
+        "yes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm and explain why it fits the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "YES. This is an ad hominem attack.",
+          "subtitle": "A (Attack): Yes, brings up a personal divorce.\nB (Instead of Argument): Yes, ignores the economic policy."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "Here's another. 'Someone posted a detailed analysis of a movie's plot holes. The first comment in reply was, 'You clearly don't know anything about film; your profile picture is a cartoon.'' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "example",
+        "movie",
+        "cartoon"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Third positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 3: 'You don't know anything about film; your profile picture is a cartoon.'",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Yes. It attacks the person by insulting their profile picture, and it's used instead of addressing the analysis of the movie's plot holes. This is an example of an ad hominem attack.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "attack",
+        "instead of",
+        "yes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm and explain why it fits the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "YES. This is an ad hominem attack.",
+          "subtitle": "A (Attack): Yes, insults the person's profile picture.\nB (Instead of Argument): Yes, ignores the movie analysis."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "Last one. 'When Mark gave his dad advice on how to fix the computer, his dad replied, 'What would you know about it? You can't even keep your room clean.'' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "example",
+        "computer",
+        "room clean"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Fourth positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 4: 'What would you know about computers? You can't even keep your room clean.'",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "Yes. It attacks the person by criticizing their messy room, and it's used instead of addressing the advice about the computer. This is an example of an ad hominem attack.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "attack",
+        "instead of",
+        "yes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm and explain why it fits the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "YES. This is an ad hominem attack.",
+          "subtitle": "A (Attack): Yes, criticizes his messy room.\nB (Instead of Argument): Yes, ignores the computer advice."
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Now let's look at things that are NOT ad hominem attacks. Listen carefully. 'My opponent's disorganization is a real concern, which is why her recycling plan fails to include a clear budget or a schedule for pickups.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "negative",
+        "disorganization",
+        "budget"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example violating rule B (A & ~B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 1: 'Her disorganization is why her recycling plan has no budget or schedule.'",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "No. This is not an ad hominem attack. It does mention a personal trait, but it uses that trait as evidence to address the argument directly. It doesn't attack instead of addressing the argument. Part B is missing.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "evidence",
+        "address"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: The personal trait is used as part of the argument, not as a replacement for it.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "NO. This is not an ad hominem attack.",
+          "subtitle": "A (Attack): Yes, mentions disorganization.\nB (Instead of Argument): NO, it directly addresses the plan's flaws."
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "Listen to this one. 'While the recycling program is an interesting idea, I think the more urgent issue we need to discuss is the quality of the food in the cafeteria.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "negative",
+        "cafeteria",
+        "urgent"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example violating rule A (~A & B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 2: 'The recycling idea is interesting, but we should talk about the cafeteria food instead.'",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "No. This is not an ad hominem attack. The speaker does ignore the argument, but there is no personal attack. It's just changing the subject. Part A is missing.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "attack",
+        "missing"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: The argument is ignored, but there's no personal attack.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "NO. This is not an ad hominem attack.",
+          "subtitle": "A (Attack): NO, there is no personal attack.\nB (Instead of Argument): Yes, it ignores the recycling idea."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "Last non-example. 'I disagree with the proposed recycling plan because the school's own budget report shows we would have to cut funding from the arts program to afford the new bins.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "negative",
+        "disagree",
+        "budget"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example violating both rules (~A & ~B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 3: 'I disagree with the plan because the budget shows it would cut arts funding.'",
+          "subtitle": "Is this an ad hominem attack?"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "No. This is not an ad hominem attack. There is no personal attack, and the speaker directly addresses the argument with evidence from the budget. Both parts A and B are missing. This is just a good counter-argument.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "counter-argument",
+        "evidence"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: It's a respectful, evidence-based counter-argument.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "NO. This is not an ad hominem attack.",
+          "subtitle": "A (Attack): NO, there is no personal attack.\nB (Instead of Argument): NO, it directly addresses the argument."
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "Time to test your understanding. I'll read a situation. You tell me if it's an ad hominem attack. Here's the first one. A scientist presents data on rising sea levels. A talk show host responds, 'We can't trust this data from a so-called 'scientist' who gets funding from a liberal university.' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "scientist",
+        "university"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 1: A host says we can't trust a 'so-called scientist' from a 'liberal university.'",
+          "subtitle": "Is this an ad hominem attack? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "The answer is Yes. Let's check our rule. Is there an attack on the person? Yes, the host attacks the scientist's credibility. Is it used instead of addressing the argument? Yes, the host dismisses the data without analyzing it. It fits both parts.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "yes",
+        "reasoning",
+        "test"
+      ],
+      "action": "Observe student",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: Yes",
+          "subtitle": "A (Attack): Yes, attacks the scientist's credibility.\nB (Instead of Argument): Yes, dismisses the data without analysis."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Next one. During a code review, Programmer A says, 'This function is inefficient.' Programmer B replies, 'That's a lazy criticism. This function is efficient because it uses a faster algorithm for large datasets.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "programmer",
+        "lazy"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 2: 'That's a lazy criticism. This function is efficient because it uses a faster algorithm.'",
+          "subtitle": "Is this an ad hominem attack? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "The answer is No. Let's check. Is there an attack on the person? Yes, calling the criticism 'lazy' is a minor attack. But is it used instead of addressing the argument? No. Programmer B gives a specific, technical reason to defend their code. Because Part B is missing, it's not an ad hominem.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "reasoning",
+        "test"
+      ],
+      "action": "Observe student",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No",
+          "subtitle": "A (Attack): Yes, calls the criticism 'lazy'.\nB (Instead of Argument): NO, provides a technical reason to defend the code."
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "Here's another. Two friends are arguing about the best basketball player. Liam says, 'LeBron is the best.' Sarah replies, 'Well, you're just a bandwagon fan who knows nothing about basketball.' Is this an ad hominem attack?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "basketball",
+        "bandwagon"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 3: 'LeBron is the best.' 'Well, you're just a bandwagon fan who knows nothing.'",
+          "subtitle": "Is this an ad hominem attack? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "The answer is Yes. Let's check. Is there an attack on the person? Yes, Sarah calls Liam a 'bandwagon fan.' Is it used instead of addressing the argument? Yes, she doesn't give any reasons why another player is better; she just insults Liam. It fits both parts.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "yes",
+        "reasoning",
+        "test"
+      ],
+      "action": "Observe student",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: Yes",
+          "subtitle": "A (Attack): Yes, calls him a 'bandwagon fan'.\nB (Instead of Argument): Yes, gives no evidence, just an insult."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "teacher": "Next. At a town hall about a new skatepark, a resident argues it will be too noisy. The mayor responds, 'Your point about noise is valid. The current plan includes sound-dampening walls and a 9 PM closing time to address that concern.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "mayor",
+        "noise"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 4: A mayor responds to a noise complaint with specific solutions like sound-dampening walls.",
+          "subtitle": "Is this an ad hominem attack? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 27,
+      "teacher": "The answer is No. Let's check our rule. Is there an attack on the person? No, the mayor is respectful. Is it used instead of addressing the argument? No, the mayor directly addresses the argument. Both parts are missing.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "reasoning",
+        "test"
+      ],
+      "action": "Observe student",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No",
+          "subtitle": "A (Attack): NO, the response is respectful.\nB (Instead of Argument): NO, the response directly addresses the concern."
+        }
+      }
+    },
+    {
+      "id": 28,
+      "teacher": "Last test question. A student council candidate promises better snacks. Her opponent replies, 'Instead of empty promises about snacks, let's talk about improving Wi-Fi in the library.' Is this an ad hominem attack?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "snacks",
+        "wifi"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 5.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 5: 'Instead of empty promises about snacks, let's talk about improving Wi-Fi.'",
+          "subtitle": "Is this an ad hominem attack? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 29,
+      "teacher": "The answer is No. Let's check. Is there an attack on the person? No. Calling a promise 'empty' is a critique of the idea, not the person. Is it used instead of addressing the argument? Yes, the opponent does change the subject. But since Part A is missing, it's not an ad hominem.",
+      "expectedResponse": "Student understands the reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "reasoning",
+        "test"
+      ],
+      "action": "Observe student",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 5.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No",
+          "subtitle": "A (Attack): NO, criticizing an idea isn't a personal attack.\nB (Instead of Argument): Yes, the topic is changed."
+        }
+      }
+    },
+    {
+      "id": 30,
+      "teacher": "Great job. Let's go back to our original sentence from the 'Guide to Debate Club'. Listen again: 'Instead of addressing my points about the school's recycling program, my opponent resorted to an ad hominem attack, claiming I was 'too disorganized' to have a valid opinion.'",
+      "expectedResponse": "Student is listening.",
+      "responseType": "none",
+      "keywords": [
+        "source",
+        "ad hominem",
+        "disorganized"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Return to the source text to solidify understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Original Sentence:",
+          "subtitle": "...my opponent resorted to an ad hominem attack, claiming I was 'too disorganized' to have a valid opinion."
+        }
+      }
+    },
+    {
+      "id": 31,
+      "teacher": "Using our two-part rule, tell me why this is a perfect example of an ad hominem attack.",
+      "expectedResponse": "It attacks the person by calling them disorganized, and it does that instead of talking about the recycling program.",
+      "responseType": "contains",
+      "keywords": [
+        "attack",
+        "disorganized",
+        "instead of",
+        "recycling"
+      ],
+      "action": "Wait for response",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Ask students to apply the rule to the source text.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Why is this an ad hominem attack?",
+          "subtitle": "Use the A + B rule in your answer."
+        }
+      }
+    },
+    {
+      "id": 32,
+      "teacher": "Exactly right. The opponent attacks the person's character—calling them disorganized—as a way to avoid talking about the actual argument, which was the recycling program. You now know what an ad hominem is.",
+      "expectedResponse": "Student shows understanding.",
+      "responseType": "none",
+      "keywords": [
+        "conclusion",
+        "ad hominem"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": false,
+      "note": "Confirm student understanding and conclude the lesson.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Lesson Complete!",
+          "subtitle": "Ad hominem = An attack on the person instead of the argument."
+        }
+      }
+    }
+  ]
+}

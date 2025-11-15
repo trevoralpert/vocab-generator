@@ -1,0 +1,1070 @@
+{
+  "id": "vocabulary-straw-man-fallacy",
+  "title": "Faultless Vocabulary Instruction: 'Straw man fallacy'",
+  "description": "A vocabulary lesson teaching the word 'Straw man fallacy' using structural precision methods.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of logical arguments"
+  ],
+  "correctionProcedure": "Remember: A straw man fallacy is when someone ignores the real argument, creates a weaker, fake version, and then attacks the fake version. Let's practice the gesture: Real argument (A), fake argument (B), attack the fake (C).",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today we're learning a term you might hear in debates, online discussions, or even everyday arguments. Let's start with a sentence from 'The High School Debater's Handbook'.",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "straw",
+        "man",
+        "fallacy"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "note": "Introduce the context for the new term.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Let's look at this sentence:",
+          "subtitle": "\"During the debate, my opponent accused me of wanting to abolish all school rules, which was a classic straw man fallacy; I had only suggested that the dress code be updated.\""
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "Based on this sentence, what do you think a 'straw man fallacy' might be? Just take a guess.",
+      "expectedResponse": "A type of argument, a lie, an exaggeration.",
+      "responseType": "contains",
+      "keywords": [
+        "argument",
+        "exaggeration",
+        "lie",
+        "misunderstanding"
+      ],
+      "action": "Wait for response",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": false,
+      "note": "Elicit initial student ideas before providing the formal definition.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "What do you think a 'straw man fallacy' is?",
+          "subtitle": "Use the sentence for clues."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "Good thinking. A straw man fallacy is a specific type of unfair debate tactic. It's when someone ignores the real argument, creates a weaker, fake version of it—like a scarecrow made of straw—and then knocks down that fake version to pretend they've won the real argument.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "straw",
+        "man",
+        "fallacy",
+        "definition"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Provide the core definition.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Straw man fallacy",
+          "subtitle": "An unfair debate tactic where someone creates a weaker, fake version of an argument and attacks that instead of the real one."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "For it to be a straw man fallacy, three things must happen. We'll call them A, B, and C. First, (A) someone presents a real argument. Second, (B) another person creates a distorted, weaker version of that argument—the 'straw man.' Third, (C) that person attacks the distorted version, not the real one.",
+      "expectedResponse": "A, B, C.",
+      "responseType": "none",
+      "keywords": [
+        "rule",
+        "A",
+        "B",
+        "C",
+        "argument",
+        "distorted",
+        "attack"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Introduce the logical rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The Rule: A & B & C",
+          "subtitle": "A: Original Argument\nB: Distorted Version (the 'straw man')\nC: Attack on Distorted Version"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Let's learn a gesture to remember this. Watch me. For A, the real argument, hold up your left hand, palm flat and steady. Like this. This is the real, strong argument. Your turn.",
+      "expectedResponse": "Student holds up left hand, palm flat.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "A",
+        "real",
+        "argument"
+      ],
+      "action": "Observe student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Teach the gesture for component A.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Gesture for A: The Real Argument",
+          "subtitle": "Hold your left hand up, palm flat and steady."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "Great. Now for B, the distorted version. Use your right hand to build a wobbly, flimsy figure in the air next to your left hand. This is the weak, fake argument—the straw man. Try it.",
+      "expectedResponse": "Student makes a 'wobbly figure' gesture with right hand.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "B",
+        "distorted",
+        "fake"
+      ],
+      "action": "Observe student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Teach the gesture for component B.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Gesture for B: The Distorted Version",
+          "subtitle": "Use your right hand to build a wobbly figure in the air."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Perfect. Finally, for C, the attack. Use your right hand to swiftly 'karate chop' and knock down the imaginary straw man you just built. Then, they attack the fake one. Your turn.",
+      "expectedResponse": "Student makes a 'karate chop' gesture.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "C",
+        "attack"
+      ],
+      "action": "Observe student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Teach the gesture for component C.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Gesture for C: Attack the Fake",
+          "subtitle": "Use your right hand to 'karate chop' the imaginary figure."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Now let's put it all together. A: Real argument. B: Fake argument. C: Attack the fake. Do it with me.",
+      "expectedResponse": "Student performs the full A-B-C gesture sequence.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "practice",
+        "A",
+        "B",
+        "C"
+      ],
+      "action": "Perform gesture with student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": false,
+      "note": "Practice the entire sequence to build fluency.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Practice Together: A, B, C",
+          "subtitle": "1. Left hand steady (A)\n2. Build wobbly figure (B)\n3. Chop the figure (C)"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "Let's look at some examples. Remember to check for all three parts: A, B, and C. Here's the first one. Ms. Davis says, 'Our city should invest more in public transportation to reduce traffic.' Her opponent, Mr. Smith, replies, 'Ms. Davis wants to take away everyone's cars and force us all onto crowded buses. This attack on our freedom is unacceptable.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "positive",
+        "transportation"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Present the first positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 1:",
+          "subtitle": "Ms. Davis: 'We should invest more in public transportation.'\nMr. Smith: 'So she wants to take away everyone's cars! This is an attack on freedom!'"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "Is this a straw man fallacy? Does it have A, B, and C?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding of the first example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Yes, it is. (A) The original argument was to invest more in public transit. (B) The distorted version is that she wants to take away everyone's cars. (C) Mr. Smith then attacks that distorted version. He's not arguing about transit funding; he's arguing against taking cars away.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "A",
+        "B",
+        "C"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it's a positive example, referencing the rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Yes! It's a straw man fallacy.",
+          "subtitle": "A: Invest more in transit.\nB: Take away everyone's cars.\nC: Attacks the idea of taking cars."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "Here's another. In class, Liam says, 'I think the main character's decision was a bit selfish.' The teacher responds, 'So you're saying the character is a completely evil villain? Let's discuss why that's a simplistic reading.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "literature",
+        "selfish"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Present the second positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 2:",
+          "subtitle": "Liam: 'That decision was a bit selfish.'\nTeacher: 'So you're saying the character is a completely evil villain?'"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "Is this a straw man fallacy?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Exactly. This is a straw man fallacy because... (A) Liam's argument was that one decision was 'a bit selfish.' (B) The teacher distorted it to mean the character is a 'completely evil villain.' (C) The teacher then attacks that extreme, distorted version.",
+      "expectedResponse": "Got it.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "A",
+        "B",
+        "C"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Explain the components of the second example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Yes! It's a straw man fallacy.",
+          "subtitle": "A: The decision was 'a bit selfish.'\nB: The character is 'completely evil.'\nC: Attacks the 'evil villain' idea."
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "How about this one? A teenager asks their parent, 'Could you help me with my homework for 15 minutes?' The parent replies, 'What? You expect me to drop everything and do all of your homework for you? You need to be more independent.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "homework",
+        "parent"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Present the third positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 3:",
+          "subtitle": "Teen: 'Can you help for 15 minutes?'\nParent: 'So you want me to do ALL your homework for you?'"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "Is this a straw man fallacy?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "You got it. This is a straw man fallacy because... (A) The original request was for 15 minutes of help. (B) The parent distorted it to mean the teen wants them to do all the homework. (C) The parent then attacks that distorted version by lecturing about independence.",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "A",
+        "B",
+        "C"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Explain the components of the third example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Yes! It's a straw man fallacy.",
+          "subtitle": "A: A request for 15 mins of help.\nB: A demand to do all the homework.\nC: Attacks the demand by lecturing."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "Last positive example. On a gaming forum, User1 posts, 'The developers should fix the bugs before adding more features.' User2 replies, 'Oh, so you just want the developers to stop working and never release any new content ever again? The game would die!'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "gaming",
+        "bugs"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Present the fourth positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 4:",
+          "subtitle": "User1: 'Fix bugs before adding features.'\nUser2: 'So you want them to stop working and never release new content?'"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "Is this a straw man fallacy?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "Correct again. This is a straw man fallacy because... (A) The original argument was to prioritize bug fixes. (B) The distorted version is that the user wants development to stop completely. (C) User2 then attacks that distorted idea. All three parts are there.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "A",
+        "B",
+        "C"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Explain the components of the fourth example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Yes! It's a straw man fallacy.",
+          "subtitle": "A: Prioritize bug fixes.\nB: Stop all development.\nC: Attacks the idea of stopping development."
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "Now, let's look at things that are NOT straw man fallacies. These are 'close but not quite.' Pay attention to which part of our A-B-C rule is missing.",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "negative",
+        "example",
+        "not"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Transition to negative examples.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "What is NOT a straw man fallacy?",
+          "subtitle": "Look for the missing part: A, B, or C."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Here's the first non-example. Liam says, 'I think the character's decision was a bit selfish.' The teacher responds, 'That's an interesting point, but on the next page, the character explains they did it to protect their family. So while it seemed selfish, it was actually motivated by sacrifice.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "negative",
+        "example",
+        "selfish"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Present the first negative example (missing B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 1:",
+          "subtitle": "Liam: 'That decision was a bit selfish.'\nTeacher: 'Interesting, but the text shows it was a sacrifice to protect family.'"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "Is that a straw man fallacy?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "no"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "Correct, it's not. Why? Because component B, the distorted version, is missing. The teacher addresses Liam's actual argument (A) and provides a counterpoint from the text. This is just a normal, healthy debate.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "negative",
+        "missing",
+        "B"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing component B.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "No. This is a direct disagreement.",
+          "subtitle": "A: The decision was selfish. (Present)\nB: Distorted Version (MISSING)\nC: The teacher attacks the real argument."
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "Here's another non-example. Ms. Davis says, 'Our city should invest more in public transportation...' but before she can explain, Mr. Smith interrupts, 'Why should we listen to Ms. Davis? She got a speeding ticket last year!'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "negative",
+        "example",
+        "speeding",
+        "ticket"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Present the second negative example (missing B, attack on person).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 2:",
+          "subtitle": "Ms. Davis: 'We should invest in transit...'\nMr. Smith: 'Why listen to her? She got a speeding ticket!'"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "teacher": "Is that a straw man fallacy?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "no"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "teacher": "Right, it's not. This is a different kind of fallacy, called an 'ad hominem' attack. Component B, the distorted argument, is missing. Mr. Smith doesn't distort her argument; he ignores it completely and attacks her character instead.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "negative",
+        "missing",
+        "B",
+        "ad",
+        "hominem"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing B and attack is on the person.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "No. This is a personal attack.",
+          "subtitle": "A: Invest in transit. (Present)\nB: Distorted Version (MISSING)\nC: The attack is on Ms. Davis, not her argument."
+        }
+      }
+    },
+    {
+      "id": 28,
+      "teacher": "Last non-example. The teenager asks, 'Could you help me with my homework for 15 minutes?' The parent replies, 'So you expect me to do all of your homework for you? ...Actually, that's not fair. Let's talk about your real request. I can help for 5 minutes now.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "negative",
+        "example",
+        "homework"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Present the third negative example (missing C).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Non-Example 3:",
+          "subtitle": "Teen: 'Can you help for 15 minutes?'\nParent: 'So you want me to do it all for you? ...Wait, that's not fair. Let's talk about your real request.'"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "teacher": "Is that a straw man fallacy?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "no"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Check for understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "teacher": "Correct. It's not a fallacy. Why? The parent starts to create a straw man (B), but then catches themselves and does NOT attack it. Component C is missing. Instead, they return to the original argument (A). This is good communication!",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "negative",
+        "missing",
+        "C"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing component C.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "No. This is self-correction.",
+          "subtitle": "A: Request for help. (Present)\nB: Distorted Version. (Present)\nC: Attack on Distorted Version (MISSING)"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "teacher": "Okay, time to test your understanding. I'll give you a scenario, and you tell me 'Yes' if it's a straw man fallacy or 'No' if it's not. Be ready to explain why.",
+      "expectedResponse": "Ready.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "understanding"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Transition to the test section.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test Your Understanding",
+          "subtitle": "Is it a straw man fallacy? Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "teacher": "Number 1: A science teacher explains evolution. A student says, 'I refuse to believe my great-grandfather was a monkey.' The teacher replies, 'The theory doesn't state that. It says we share a common ancestor. That's a common misconception.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "evolution",
+        "monkey"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Present test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 1:",
+          "subtitle": "Student: 'I won't believe my grandpa was a monkey.'\nTeacher: 'That's not what the theory says. It's about a common ancestor.'"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "teacher": "Is the teacher committing a straw man fallacy?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "no"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Ask for student response on test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is the TEACHER committing a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "teacher": "The answer is No. The student creates a straw man, but the teacher does not attack it. Instead, the teacher corrects the distortion and addresses the actual theory. This is clarification, not a fallacy.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "test",
+        "clarification"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No",
+          "subtitle": "Reasoning:\nA: Theory of evolution (Present)\nB: We came from monkeys (Student's distortion)\nC: Teacher corrects B instead of attacking it (MISSING)"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "teacher": "Number 2: During a discussion on school lunches, a student argues, 'We should have more healthy options like salads.' Another student retorts, 'So you want us to eat nothing but rabbit food and take away our pizza? That's a terrible idea.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "lunch",
+        "salad"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Present test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 2:",
+          "subtitle": "Student 1: 'We should have more healthy options.'\nStudent 2: 'So you want to take away our pizza and make us eat rabbit food?'"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "teacher": "Is the second student committing a straw man fallacy?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Ask for student response on test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is Student 2 committing a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "teacher": "The answer is Yes. The original argument for *more* healthy options is distorted into an argument for *only* 'rabbit food' and taking away other options. This distorted version is then attacked.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "test",
+        "distortion"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: Yes",
+          "subtitle": "Reasoning:\nA: Add more healthy options. (Present)\nB: Eat only rabbit food, no pizza. (Present)\nC: Attacks the 'only rabbit food' idea. (Present)"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "teacher": "Number 3: A history teacher says, 'To understand this conflict, we must analyze the economic motivations of both sides.' A parent later says, 'I'm concerned you're teaching that all wars are just about money and that patriotism doesn't matter.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "history",
+        "economics"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Present test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 3:",
+          "subtitle": "Teacher: 'We must analyze economic motivations.'\nParent: 'You're teaching that wars are ONLY about money and patriotism is irrelevant.'"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "teacher": "Is the parent committing a straw man fallacy?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "yes"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Ask for student response on test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is the parent committing a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "teacher": "The answer is Yes. The teacher's argument to *analyze* economic motivations is distorted into a position that wars are *only* about money. The parent attacks this oversimplified, distorted position.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "test",
+        "oversimplified"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: Yes",
+          "subtitle": "Reasoning:\nA: Analyze economic motivations. (Present)\nB: Wars are only about money. (Present)\nC: Parent attacks the 'only about money' idea. (Present)"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "teacher": "Last one. Candidate A says, 'I believe we need to reform our tax code.' Candidate B responds, 'I agree reform is needed, but your specific plan would hurt small businesses, which I cannot support.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "tax",
+        "reform"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Present test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 4:",
+          "subtitle": "Candidate A: 'We need tax reform.'\nCandidate B: 'I agree, but your specific plan would hurt small businesses.'"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "teacher": "Is Candidate B committing a straw man fallacy?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "no"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Ask for student response on test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is Candidate B committing a straw man fallacy?",
+          "subtitle": "Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "teacher": "The answer is No. There is no distortion here. Candidate B refers to the specifics of the actual plan and attacks the original plan, not a fake version. This is a direct disagreement on policy.",
+      "expectedResponse": "Understood.",
+      "responseType": "none",
+      "keywords": [
+        "explanation",
+        "test",
+        "disagreement"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide detailed reasoning for test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No",
+          "subtitle": "Reasoning:\nA: We need tax reform (specifically, my plan). (Present)\nB: Distorted Version (MISSING)\nC: Candidate B attacks the actual plan (A)."
+        }
+      }
+    },
+    {
+      "id": 44,
+      "teacher": "Excellent work. Let's go back to the sentence we started with from 'The High School Debater's Handbook.'",
+      "expectedResponse": "Okay.",
+      "responseType": "none",
+      "keywords": [
+        "source",
+        "connect",
+        "review"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Return to the original source text.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Back to the beginning:",
+          "subtitle": "\"During the debate, my opponent accused me of wanting to abolish all school rules, which was a classic straw man fallacy; I had only suggested that the dress code be updated.\""
+        }
+      }
+    },
+    {
+      "id": 45,
+      "teacher": "Now that you're an expert, use our A-B-C rule to explain exactly why this is a straw man fallacy. What is A? What is B? And what is C?",
+      "expectedResponse": "A is updating the dress code. B is abolishing all rules. C is the opponent attacking the idea of abolishing all rules.",
+      "responseType": "contains",
+      "keywords": [
+        "dress",
+        "code",
+        "abolish",
+        "rules",
+        "attack"
+      ],
+      "action": "Wait for response",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Ask students to apply the rule to the source text.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Explain the fallacy using A, B, and C.",
+          "subtitle": "A: Original Argument = ?\nB: Distorted Version = ?\nC: Attack on Distorted Version = ?"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "teacher": "That is a perfect breakdown. (A) The original argument was just to update the dress code. (B) The opponent distorted this into a much more extreme position: abolishing all school rules. (C) The opponent then attacked that fake, extreme position. You've mastered the straw man fallacy!",
+      "expectedResponse": "Hooray!",
+      "responseType": "none",
+      "keywords": [
+        "confirmation",
+        "summary",
+        "mastered"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": false,
+      "note": "Confirm the correct analysis and conclude the lesson.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Perfect!",
+          "subtitle": "A: Suggest updating the dress code.\nB: Accuse of wanting to abolish all rules.\nC: Attack the idea of abolishing all rules."
+        }
+      }
+    }
+  ]
+}

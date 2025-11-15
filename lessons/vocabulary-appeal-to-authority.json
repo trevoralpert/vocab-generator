@@ -1,0 +1,659 @@
+{
+  "id": "vocabulary-appeal-to-authority",
+  "title": "Faultless Vocabulary Instruction: 'Appeal to authority'",
+  "description": "A vocabulary lesson teaching the term 'appeal to authority' using structural precision methods.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of gestures and actions"
+  ],
+  "correctionProcedure": "Remember: An appeal to authority is an argument that uses a famous or respected person who isn't an expert on that specific topic. Let's practice the gesture.",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today we're going to learn a new term from a news article. Let's read the sentence.",
+      "expectedResponse": "The student reads the sentence.",
+      "responseType": "action",
+      "keywords": [
+        "appeal to authority",
+        "source"
+      ],
+      "action": "Observe student",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "note": "Ensure student reads the text aloud or silently.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The viral social media post about the new 'miracle diet' was quickly debunked by health experts, who pointed out that its only evidence was an appeal to authority—a quote from a celebrity influencer, not a registered dietitian.",
+          "subtitle": "Source: Student News Daily"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "The term we are learning is 'appeal to authority'. By the end of this lesson, you will know exactly what an appeal to authority is and what it is not.",
+      "expectedResponse": "Okay.",
+      "responseType": "contains",
+      "keywords": [
+        "appeal to authority"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": false,
+      "note": "The goal is to set a clear objective for the lesson.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Our new term is:\n\n<font size='6'><b>Appeal to authority</b></font>"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "An appeal to authority is an argument that tries to prove a point by using the backing of a famous or respected person who is not actually an expert on that specific topic. Listen again...",
+      "expectedResponse": "Listens to the definition.",
+      "responseType": "action",
+      "keywords": [
+        "definition",
+        "expert",
+        "argument"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Deliver the definition clearly and concisely.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Appeal to authority</b>: An argument that tries to prove a point by using the backing of a famous or respected person who is not actually an expert on that specific topic."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "There's a gesture for appeal to authority. Watch me. First, I hold one hand up high, pointing up, for the respected person or authority. Then, with my other hand, I make a flat chopping motion away from the first hand, to show their expertise is in a different area. My turn.",
+      "expectedResponse": "Watches the teacher demonstrate.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "authority",
+        "expertise"
+      ],
+      "action": "Demonstrate gesture",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Perform the gesture clearly. Hand 1 up high. Hand 2 chops sideways.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "<b>Gesture:</b>\n1. One hand up high (Authority).\n2. Other hand chops sideways (Expertise is somewhere else)."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Now, let's do it together. Get ready. (Teacher performs gesture with student). Again. (Performs gesture again). Your turn. Do the gesture for appeal to authority.",
+      "expectedResponse": "Student performs the two-part gesture correctly.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "practice"
+      ],
+      "action": "Observe student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Check for correct performance of both parts of the gesture.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Your turn. Show me the gesture for <b>appeal to authority</b>."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "An appeal to authority has two parts. A: A claim is supported by a respected or famous person. B: That person's expertise is not in the topic of the claim. It must have both parts.",
+      "expectedResponse": "Okay.",
+      "responseType": "contains",
+      "keywords": [
+        "rule",
+        "component",
+        "expertise"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": false,
+      "note": "This explicitly states the logical rule for the concept.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Logical Rule: A & B</b>\n\n<b>A: Citing an Authority for Support</b>\n(A claim is supported by a famous/respected person)\n\n<b>B: Irrelevant Expertise</b>\n(The authority is not an expert on the topic)"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Let's look at an example. A TV commercial shows a famous actor saying, 'You should use this new investment app. I use it!' Is this an appeal to authority?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "actor",
+        "investment",
+        "commercial"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "This is a clear positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A TV commercial for a new investment app shows a famous actor recommending it.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Yes. This is an appeal to authority because a claim (you should use this app) is supported by a person (a famous actor) who is not an expert on the topic (financial markets). It has both Component A and Component B.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "component A",
+        "component B",
+        "expert"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Reinforce the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Yes.</b> It is an appeal to authority.\n\n<b>A: Citing Authority?</b> Yes, a famous actor.\n<b>B: Irrelevant Expertise?</b> Yes, actors are not financial experts."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "How about this one? In a school debate, a student says, 'My opponent's environmental plan is bad. A famous tech billionaire said climate change isn't a major threat.' Is this an appeal to authority?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "debate",
+        "billionaire",
+        "environmental"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Varying the context to a formal debate.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "In a debate, a student argues against an environmental plan by quoting a tech billionaire who builds rockets.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "Yes. This is an appeal to authority because a claim (the plan is bad) is supported by a person (a tech billionaire) who is not an expert on the topic (climate science). It has both Component A and Component B.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "component A",
+        "component B",
+        "expert"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Reinforce the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Yes.</b> It is an appeal to authority.\n\n<b>A: Citing Authority?</b> Yes, a tech billionaire.\n<b>B: Irrelevant Expertise?</b> Yes, building rockets is not climate science."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Listen to this one. During a family discussion, your uncle, who is a successful lawyer, says, 'You don't really need to wear sunscreen.' Is this an appeal to authority?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "family",
+        "lawyer",
+        "sunscreen"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Varying the context to an informal setting.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A successful lawyer tells his family they don't need to wear sunscreen.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "Yes. This is an appeal to authority because a claim (you don't need sunscreen) is supported by a person (a successful lawyer) who is not an expert on the topic (dermatology). It has both Component A and Component B.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "component A",
+        "component B",
+        "expert"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Reinforce the A & B rule.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Yes.</b> It is an appeal to authority.\n\n<b>A: Citing Authority?</b> Yes, a successful lawyer.\n<b>B: Irrelevant Expertise?</b> Yes, law is not dermatology."
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "Now we'll look at things that are NOT an appeal to authority. They will be missing at least one part of our rule. Listen. 'My dermatologist, who has treated skin cancer for 20 years, told me that sunscreen is vital.' Is this an appeal to authority?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "dermatologist",
+        "sunscreen",
+        "not"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "This example has A but is missing B (A & ~B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A dermatologist with 20 years of experience says that wearing sunscreen is vital to prevent skin cancer.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Correct, it is not. This is not an appeal to authority because it is missing Component B. Although a claim is supported by an authority, that authority is a relevant expert on the topic. This is a valid use of expertise.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "relevant",
+        "expert",
+        "component B"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: the expert is relevant.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>No.</b> It is not an appeal to authority.\n\n<b>A: Citing Authority?</b> Yes, a dermatologist.\n<b>B: Irrelevant Expertise?</b> <font color='red'>No, the expertise is relevant.</font>"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "Here's another non-example. A famous tech billionaire is asked his views on climate change. He says, 'I find the issue complicated and I'm not sure what to believe.' Is this an appeal to authority?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "billionaire",
+        "uncertain",
+        "not"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "This example is missing A (~A & B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A famous tech billionaire says he is uncertain about climate change.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "That's right. This is not an appeal to authority because it is missing Component A. No claim is being supported by the billionaire's authority; he is just stating his personal uncertainty.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "claim",
+        "component A",
+        "uncertainty"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: no claim is being made.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>No.</b> It is not an appeal to authority.\n\n<b>A: Citing Authority for Support?</b> <font color='red'>No, no claim is being supported.</font>\n<b>B: Irrelevant Expertise?</b> Yes, his expertise is elsewhere."
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "Last non-example. An ad says, 'This new investment app is a good choice because it has the lowest fees on the market and uses encryption to protect your data.' Is this an appeal to authority?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "fees",
+        "data",
+        "encryption"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "This example is missing both A and B (~A & ~B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "An ad says an investment app is good because it has low fees and strong data protection.",
+          "subtitle": "Is this an appeal to authority?"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "Exactly. This is not an appeal to authority because it is missing Component A. The argument is based on data and features, not a person's status. No authority is cited at all.",
+      "expectedResponse": "Understands the explanation.",
+      "responseType": "action",
+      "keywords": [
+        "data",
+        "features",
+        "component A"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: the argument is based on facts, not authority.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>No.</b> It is not an appeal to authority.\n\n<b>A: Citing Authority?</b> <font color='red'>No, no authority is cited.</font>\n<b>B: Irrelevant Expertise?</b> <font color='red'>N/A</font>"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "Time to test your understanding. I'll show you a situation, and you tell me if it is an appeal to authority. A car commercial shows a famous fashion model driving a new truck. She says, 'This truck has the most reliable engine. I trust it, and so should you.' Is this an appeal to authority?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "test",
+        "model",
+        "truck"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test Item 1. Correct answer is Yes.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A famous fashion model in a commercial says a truck's engine is the most reliable.",
+          "subtitle": "Is this an appeal to authority? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "Yes, that's correct. The model's fame is used to support a claim about the engine, but she is an expert in fashion, not mechanical engineering.",
+      "expectedResponse": "Understands the reasoning.",
+      "responseType": "action",
+      "keywords": [
+        "reasoning",
+        "model",
+        "engineering"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Reasoning: Yes (A & B are present).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Answer: Yes</b>\n\n<b>A: Citing Authority?</b> Yes, a famous fashion model.\n<b>B: Irrelevant Expertise?</b> Yes, she is not a mechanical engineer.\n\n<b>Result:</b> This is an appeal to authority."
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "Next one. At a school board meeting, a parent argues, 'My son's grades went down after he started this new math program. The data shows it isn't working for him.' Is this an appeal to authority?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "parent",
+        "grades",
+        "math"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test Item 2. Correct answer is No.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A parent argues against a new math curriculum because his son's grades went down.",
+          "subtitle": "Is this an appeal to authority? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Correct, it is not. The argument is based on personal data—the son's grades—not on the status of an authority figure.",
+      "expectedResponse": "Understands the reasoning.",
+      "responseType": "action",
+      "keywords": [
+        "reasoning",
+        "data",
+        "grades"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Reasoning: No (Planning) - The argument is based on data, not authority.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Answer: No</b>\n\n<b>A: Citing Authority?</b> No, the argument is based on personal data (grades).\n<b>B: Irrelevant Expertise?</b> N/A.\n\n<b>Result:</b> This is not an appeal to authority."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "How about this? A government health agency releases a report stating, 'Based on 100 studies, our leading epidemiologists conclude that this vaccine is safe and effective.' Is this an appeal to authority?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "health",
+        "agency",
+        "vaccine"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test Item 3. Correct answer is No.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A government health agency's report cites its leading epidemiologists to conclude a vaccine is safe.",
+          "subtitle": "Is this an appeal to authority? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "That's right, it is not. Although authorities are cited, they are relevant experts in the field of disease study. This is a valid use of expertise.",
+      "expectedResponse": "Understands the reasoning.",
+      "responseType": "action",
+      "keywords": [
+        "reasoning",
+        "relevant",
+        "expert"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Reasoning: No (Relevant Expert) - Component B is missing.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Answer: No</b>\n\n<b>A: Citing Authority?</b> Yes, leading epidemiologists.\n<b>B: Irrelevant Expertise?</b> No, they are relevant experts.\n\n<b>Result:</b> This is not an appeal to authority."
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "Last one. Your friend says, 'A famous historian who won a prize for his books on the Civil War tweeted that this new sci-fi movie is historically inaccurate.' Is this an appeal to authority?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "historian",
+        "movie",
+        "sci-fi"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test Item 4. Correct answer is Yes.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A famous historian of the Civil War tweets that a new science fiction movie is 'historically inaccurate.'",
+          "subtitle": "Is this an appeal to authority? Yes or No."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "teacher": "Yes, it is. The historian's authority is used to support a claim about the movie, but his expertise is in the Civil War, not the rules or conventions of science fiction filmmaking.",
+      "expectedResponse": "Understands the reasoning.",
+      "responseType": "action",
+      "keywords": [
+        "reasoning",
+        "historian",
+        "sci-fi"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Reasoning: Yes (A & B are present).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Answer: Yes</b>\n\n<b>A: Citing Authority?</b> Yes, a famous historian.\n<b>B: Irrelevant Expertise?</b> Yes, his expertise is in a different field (history vs. sci-fi film).\n\n<b>Result:</b> This is an appeal to authority."
+        }
+      }
+    },
+    {
+      "id": 27,
+      "teacher": "Great job. Now let's go back to the sentence from the beginning.",
+      "expectedResponse": "Okay.",
+      "responseType": "contains",
+      "keywords": [
+        "source",
+        "sentence"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Transition back to the original context.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The viral social media post about the new 'miracle diet' was quickly debunked by health experts, who pointed out that its only evidence was an appeal to authority—a quote from a celebrity influencer, not a registered dietitian."
+        }
+      }
+    },
+    {
+      "id": 28,
+      "teacher": "Using our rule, tell me why the celebrity influencer's diet advice was an appeal to authority.",
+      "expectedResponse": "Because the celebrity is famous but isn't an expert on nutrition or diets.",
+      "responseType": "contains",
+      "keywords": [
+        "celebrity",
+        "expert",
+        "nutrition"
+      ],
+      "action": "Wait for response",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Check for student's ability to apply the A & B rule to the source text.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Why was the celebrity influencer's advice an <b>appeal to authority</b>?",
+          "subtitle": "Use the A & B rule in your answer."
+        }
+      }
+    },
+    {
+      "id": 29,
+      "teacher": "Exactly. The argument used a celebrity for support (Component A), but that celebrity is not a registered dietitian, so they have irrelevant expertise (Component B). You've learned what an appeal to authority is.",
+      "expectedResponse": "Understands the final confirmation.",
+      "responseType": "action",
+      "keywords": [
+        "celebrity",
+        "dietitian",
+        "component A",
+        "component B"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": false,
+      "note": "Final confirmation of the concept and conclusion of the lesson.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "<b>Correct!</b>\n\n<b>A: Citing Authority?</b> Yes, a celebrity influencer.\n<b>B: Irrelevant Expertise?</b> Yes, they are not a registered dietitian.\n\nThis is a perfect example of an <b>appeal to authority</b>."
+        }
+      }
+    }
+  ]
+}

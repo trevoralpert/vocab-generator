@@ -1,0 +1,108 @@
+{
+  "name": "Logical Fallacies Vocabulary Lessons",
+  "version": "1.0.0",
+  "description": "AI-generated vocabulary lessons teaching logical fallacies using Direct Instruction methodology",
+  "generated": "2025-01-15",
+  "lessonCount": 5,
+  "lessons": [
+    {
+      "id": "vocabulary-ad-hominem",
+      "filename": "vocabulary-ad-hominem.json",
+      "fallacyName": "Ad Hominem",
+      "description": "Attacking the person instead of the argument",
+      "difficulty": "Grade 10+",
+      "estimatedDuration": "15 minutes",
+      "stepCount": 33
+    },
+    {
+      "id": "vocabulary-straw-man-fallacy",
+      "filename": "vocabulary-straw-man-fallacy.json",
+      "fallacyName": "Straw Man Fallacy",
+      "description": "Distorting an argument to make it easier to attack",
+      "difficulty": "Grade 10+",
+      "estimatedDuration": "25 minutes",
+      "stepCount": 46
+    },
+    {
+      "id": "vocabulary-slippery-slope",
+      "filename": "vocabulary-slippery-slope.json",
+      "fallacyName": "Slippery Slope",
+      "description": "Claiming a small step will lead to extreme consequences",
+      "difficulty": "Grade 10+",
+      "estimatedDuration": "15 minutes",
+      "stepCount": 34
+    },
+    {
+      "id": "vocabulary-appeal-to-authority",
+      "filename": "vocabulary-appeal-to-authority.json",
+      "fallacyName": "Appeal to Authority",
+      "description": "Using dubious authority to support a claim",
+      "difficulty": "Grade 10+",
+      "estimatedDuration": "15 minutes",
+      "stepCount": 35
+    },
+    {
+      "id": "vocabulary-false-dilemma",
+      "filename": "vocabulary-false-dilemma.json",
+      "fallacyName": "False Dilemma",
+      "description": "Presenting only two options when more exist",
+      "difficulty": "Grade 10+",
+      "estimatedDuration": "15 minutes",
+      "stepCount": 36
+    }
+  ],
+  "methodology": "Direct Instruction (Engelmann)",
+  "structure": {
+    "phases": [
+      "Introduction: Context from Source",
+      "Step 1: Core Meaning",
+      "Step 2: Positive Boundary",
+      "Step 3: Negative Boundary",
+      "Step 4: Test Understanding",
+      "Step 5: Connect to Source"
+    ],
+    "responseTypes": [
+      "none",
+      "exact",
+      "contains",
+      "action"
+    ],
+    "visualTypes": [
+      "text_only",
+      "demo",
+      "worksheet",
+      "problem"
+    ]
+  },
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of logical arguments"
+  ],
+  "learningOutcomes": [
+    "Identify each logical fallacy in real-world contexts",
+    "Distinguish between fallacious and valid arguments",
+    "Apply critical thinking to evaluate arguments",
+    "Understand the structure and rules of each fallacy"
+  ],
+  "integration": {
+    "formats": [
+      "React/Next.js",
+      "Vue.js",
+      "Plain JavaScript",
+      "AI Voice Assistants",
+      "Mobile Apps"
+    ],
+    "fileSize": {
+      "total": "~500KB",
+      "average": "~100KB per lesson"
+    }
+  },
+  "license": "See parent repository LICENSE",
+  "generatedBy": "Vocabulary Lesson Generator v1.0",
+  "aiModels": [
+    "OpenAI GPT-4o",
+    "Google Gemini 2.0"
+  ]
+}
+

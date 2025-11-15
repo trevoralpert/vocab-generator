@@ -1,0 +1,698 @@
+{
+  "id": "vocabulary-slippery-slope",
+  "title": "Faultless Vocabulary Instruction: 'Slippery slope'",
+  "description": "A vocabulary lesson teaching the word 'Slippery slope' using structural precision methods.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of gestures and actions"
+  ],
+  "correctionProcedure": "Remember: A slippery slope is an argument that a small first step will unavoidably lead to a chain of events and a big, bad outcome. Let's practice the gesture again.",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today we are going to learn a new term. It comes from an article in the Northwood High School Newspaper.",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "slippery slope",
+        "newspaper"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "note": "Introduce the context where the term was found.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Source: Northwood High School Newspaper",
+          "subtitle": "Let's learn a new term."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "Listen to the sentence: 'The principal warned against the new 'open campus' lunch policy, calling it a slippery slope that could lead to students skipping classes and a general decline in academic focus.' We're going to learn exactly what a 'slippery slope' is.",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "slippery slope",
+        "principal",
+        "warned"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": false,
+      "note": "Present the term in its original context.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The principal warned against the new 'open campus' lunch policy, calling it a slippery slope...",
+          "subtitle": "What does 'slippery slope' mean?"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "A slippery slope is an argument that a small, first step will unavoidably lead to a chain of events that results in a much larger, negative outcome. Say that definition with me.",
+      "expectedResponse": "A slippery slope is an argument that a small, first step will unavoidably lead to a chain of events that results in a much larger, negative outcome.",
+      "responseType": "exact",
+      "keywords": [
+        "slippery slope",
+        "argument",
+        "chain of events",
+        "negative outcome"
+      ],
+      "action": "Repeat definition",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Introduce the core definition.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Slippery slope: An argument that a small, first step will unavoidably lead to a chain of events that results in a much larger, negative outcome.",
+          "subtitle": "Definition"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "Watch my gesture for slippery slope. First, a small first step... (hold one hand flat, palm up). Then, it leads to another thing, and another... (move hand down in cascading steps). Finally, it ends in a big, bad outcome (slap other hand). The whole motion is quick, showing it's hard to stop. My turn.",
+      "expectedResponse": "Students watch the teacher's demonstration.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "small step",
+        "chain",
+        "bad outcome"
+      ],
+      "action": "Observe demonstration",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Teacher demonstrates the gesture that encodes the logical rule.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Gesture for Slippery Slope:\n1. Small first step (hand flat)\n2. Chain of events (cascading motion)\n3. Big, bad outcome (slap)",
+          "subtitle": "Watch me."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Now, let's do the gesture together. Get ready. A small first step... leads to another thing, and another... ending in a big, bad outcome. Again!",
+      "expectedResponse": "Students perform the gesture with the teacher.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "together"
+      ],
+      "action": "Perform gesture",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": false,
+      "note": "Students practice the gesture to internalize the meaning.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "Let's do it together!",
+          "subtitle": "Your turn."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "Listen to this example. This is an example of a slippery slope. A father tells his son, 'If I let you stay up an extra 30 minutes tonight, you'll ask for an hour tomorrow, and then you'll start ignoring your bedtime altogether. Soon, you'll be too tired for school and your grades will plummet. We can't even start down that path.'",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "father",
+        "bedtime",
+        "grades"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "First positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 1: A father argues that letting his son stay up 30 minutes later will lead to ignoring bedtime and failing grades.",
+          "subtitle": "This IS a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Let's check the parts. What's the small first step? ... Staying up 30 extra minutes. What's the chain of events? ... Asking for an hour, then ignoring bedtime. What's the big, bad outcome? ... Grades plummeting. Does the father argue it's unstoppable? ... Yes, he says 'We can't even start down that path.' It has all the parts. It's a slippery slope.",
+      "expectedResponse": "Students identify the components.",
+      "responseType": "contains",
+      "keywords": [
+        "staying up",
+        "ignoring bedtime",
+        "grades plummeting"
+      ],
+      "action": "Respond to questions",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Deconstruct the example to show all components are present.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Stay up 30 extra minutes\nB: Ask for an hour -> Ignore bedtime\nC: Grades plummet\nD: 'Can't even start down that path'",
+          "subtitle": "It has all four parts."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Listen to another example of a slippery slope. A senator argued, 'This bill, which only targets foreign websites, will inevitably lead to the government monitoring domestic sites, then reading our private emails, ultimately destroying our constitutional right to privacy. We must stop this now before it's too late.'",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "senator",
+        "bill",
+        "privacy"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Second positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 2: A senator argues a new law will lead to monitoring emails and destroying privacy.",
+          "subtitle": "This IS a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "Let's check. What's the small first step? ... The new bill. What's the chain reaction? ... Monitoring domestic sites, then reading emails. What's the big, bad outcome? ... Destroying the right to privacy. Is it presented as inevitable? ... Yes, 'inevitably' and 'before it's too late.' It has all the parts.",
+      "expectedResponse": "Students identify the components.",
+      "responseType": "contains",
+      "keywords": [
+        "bill",
+        "monitoring",
+        "privacy"
+      ],
+      "action": "Respond to questions",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Deconstruct the example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: New internet bill\nB: Monitor domestic sites -> Read emails\nC: Destroy right to privacy\nD: 'Inevitably,' 'before it's too late'",
+          "subtitle": "It has all four parts."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "Here's another one. My friend warned me, 'That one donut on Fridays will become two, and soon you'll be eating them every day. Before you know it, your health will be in serious trouble. You know how these things get out of control.'",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "donut",
+        "health",
+        "trouble"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Third positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 3: A friend argues that one donut a week will lead to a daily habit and serious health trouble.",
+          "subtitle": "This IS a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Let's check the parts. What's the small first step? ... One donut. What's the chain? ... It becomes two, then every day. What's the bad outcome? ... Serious health trouble. Is it presented as unstoppable? ... Yes, 'Before you know it' and 'get out of control.' It's a slippery slope.",
+      "expectedResponse": "Students identify the components.",
+      "responseType": "contains",
+      "keywords": [
+        "donut",
+        "every day",
+        "health trouble"
+      ],
+      "action": "Respond to questions",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Deconstruct the example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: One donut\nB: Becomes two -> Becomes daily\nC: Serious health trouble\nD: 'Get out of control'",
+          "subtitle": "It has all four parts."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "Last positive example. A historian wrote that when the ancient republic allowed one general to bend a minor law, it set a precedent for others to break more important laws, leading to a breakdown of the political system and the rise of a dictatorship. The first step made the final outcome almost certain.",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "historian",
+        "law",
+        "dictatorship"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Fourth positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 4: A historian argues that bending one small law led to breaking bigger laws and ended in a dictatorship.",
+          "subtitle": "This IS a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "Let's check. Small first step? ... Bending one minor law. Chain reaction? ... Breaking more important laws, breakdown of the system. Big, bad outcome? ... Rise of a dictatorship. Inevitable? ... Yes, 'made the final outcome almost certain.' It's a slippery slope.",
+      "expectedResponse": "Students identify the components.",
+      "responseType": "contains",
+      "keywords": [
+        "bend law",
+        "breakdown",
+        "dictatorship"
+      ],
+      "action": "Respond to questions",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Deconstruct the example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Bending one minor law\nB: Breaking bigger laws -> System breakdown\nC: Rise of a dictatorship\nD: 'Almost certain'",
+          "subtitle": "It has all four parts."
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Now, listen carefully. Some things are NOT slippery slopes. Listen to this: A mother tells her son, 'If you don't wear your helmet while skateboarding, you could fall and get a serious head injury.' Is this a slippery slope?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "helmet",
+        "injury"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example 1, violating component B (Chain Reaction).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a slippery slope?\n'If you don't wear your helmet, you could fall and get a serious head injury.'",
+          "subtitle": "Listen and decide."
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "That's right, it's not. Let's see why. There's a starting action—not wearing a helmet. And there's a bad outcome—a head injury. But is there a chain of events in between? No. It's just one action leading directly to one consequence. It's missing the chain reaction. So, it's NOT a slippery slope.",
+      "expectedResponse": "Students listen to the explanation.",
+      "responseType": "none",
+      "keywords": [
+        "not",
+        "chain reaction",
+        "missing"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing B.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Not wearing helmet (Yes)\nB: Chain Reaction (NO - Missing)\nC: Head injury (Yes)\nD: Implied danger (Yes)\n\nThis is NOT a slippery slope because it's missing the chain of events.",
+          "subtitle": "Why it's not a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "How about this one? A teacher says, 'If you start by learning five new vocabulary words this week, you'll want to learn ten next week. By the end of the year, you'll have a powerful vocabulary that will help you succeed in college.' Is this a slippery slope?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "vocabulary",
+        "succeed",
+        "college"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example 2, violating component C (Negative Outcome).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a slippery slope?\n'Learning 5 words will lead to learning 10, and soon you'll have a powerful vocabulary for college.'",
+          "subtitle": "Listen and decide."
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "Correct. It's not a slippery slope. It has a first step—learning five words. It has a chain reaction—learning more and more. But is the final outcome negative? No, having a powerful vocabulary and succeeding in college is a positive outcome. A slippery slope must end in a big, BAD outcome. So, this is NOT a slippery slope.",
+      "expectedResponse": "Students listen to the explanation.",
+      "responseType": "none",
+      "keywords": [
+        "not",
+        "positive outcome",
+        "missing"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing C.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Learn 5 words (Yes)\nB: Learn 10, then more (Yes)\nC: Negative Outcome (NO - It's positive)\nD: Momentum is implied (Yes)\n\nThis is NOT a slippery slope because the outcome is good.",
+          "subtitle": "Why it's not a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "Last negative example. A city council member says, 'I understand the concern that allowing one food truck could encourage others, potentially leading to crowding and trash problems. However, we have strict regulations in place to easily manage the situation and prevent it from getting out of hand.' Is this a slippery slope?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "food truck",
+        "regulations",
+        "prevent"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Negative example 3, violating component D (Inevitability).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this a slippery slope?\nA council member says a food truck could lead to problems, but regulations will prevent it.",
+          "subtitle": "Listen and decide."
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "Exactly. This is not a slippery slope argument. Why? It has the first step, the chain, and the potential bad outcome. But the speaker specifically denies that it's inevitable or unstoppable. By saying they have regulations to 'prevent it from getting out of hand,' they are removing the 'slippery' part. So, it is NOT a slippery slope.",
+      "expectedResponse": "Students listen to the explanation.",
+      "responseType": "none",
+      "keywords": [
+        "not",
+        "prevent",
+        "inevitable"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explain why it fails: missing D.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: One food truck (Yes)\nB: More trucks -> Crowding (Yes)\nC: Trash problems (Yes)\nD: Inevitability (NO - It can be managed)\n\nThis is NOT a slippery slope because the bad outcome is not presented as inevitable.",
+          "subtitle": "Why it's not a slippery slope."
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "Time to test your understanding. I'll read a situation. You tell me if it is an example of a slippery slope. Ready? A lobbyist argues: 'If we pass this law banning plastic straws, activists will demand we ban plastic bags, then all plastic containers, until our economy is crippled. This is a path we cannot afford to step onto.' Is this a slippery slope?",
+      "expectedResponse": "Yes.",
+      "responseType": "exact",
+      "keywords": [
+        "lobbyist",
+        "straws",
+        "economy"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 1: A lobbyist argues banning straws will lead to banning all plastics and crippling the economy.",
+          "subtitle": "Slippery slope: Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "Yes, it is. It has the small first step (banning straws), a chain reaction (banning bags, then all containers), a big negative outcome (crippled economy), and the sense of inevitability ('a path we cannot afford to step onto'). It has all four parts.",
+      "expectedResponse": "Students check their reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "yes",
+        "all parts"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Explanation for test item 1.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: Yes\nA: Ban plastic straws (Present)\nB: Ban bags -> Ban all containers (Present)\nC: Crippled economy (Present)\nD: 'Path we cannot afford to step onto' (Present)\n\nThis IS a slippery slope.",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Next one. A teacher says, 'Copying a single answer from a friend on homework is cheating and will result in a zero for the assignment.' Is this a slippery slope?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "copying",
+        "cheating",
+        "zero"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 2: A teacher says copying one answer will result in a zero on the assignment.",
+          "subtitle": "Slippery slope: Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "Correct, it is not. This is a simple rule with a direct consequence. There is no chain of events. Copying doesn't lead to something else, which leads to something else. It leads directly to a zero. It's missing the chain reaction.",
+      "expectedResponse": "Students check their reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "direct consequence",
+        "chain"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Explanation for test item 2.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No\nA: Copying an answer (Present)\nB: Chain of events (ABSENT)\nC: Getting a zero (Present)\nD: N/A\n\nThis is NOT a slippery slope. It's missing the chain reaction.",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "Here's the third one. A coach tells the team, 'If we win this first game, our confidence will grow, we'll practice harder, and we'll play better as a team, which will lead us to the state championship! This first win is the key.' Is this a slippery slope?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "coach",
+        "win",
+        "championship"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 3: A coach says one win will lead to more confidence, harder practice, and a championship.",
+          "subtitle": "Slippery slope: Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "Right again, it is not. This has a first step and a chain of events. But what's the final outcome? Winning a championship. That's a positive outcome, not a negative one. A slippery slope must end in a big, bad outcome.",
+      "expectedResponse": "Students check their reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "positive outcome"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Explanation for test item 3.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No\nA: Win first game (Present)\nB: More confidence -> Harder practice (Present)\nC: Negative outcome (ABSENT - It's positive)\nD: Implied momentum (Present)\n\nThis is NOT a slippery slope. The outcome is positive.",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "teacher": "Last test. A student thinks, 'My parents are worried that if I get a smartphone, I might use social media too much, which could distract me from my schoolwork. But I've made a clear plan to limit my screen time, so it won't become a problem.' Is the student describing a slippery slope they are on?",
+      "expectedResponse": "No.",
+      "responseType": "exact",
+      "keywords": [
+        "smartphone",
+        "plan",
+        "limit"
+      ],
+      "action": "Respond with 'yes' or 'no'",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Test 4: A student thinks about their parents' worries about a smartphone but has a plan to prevent problems.",
+          "subtitle": "Slippery slope: Yes or No?"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "teacher": "Excellent. The answer is no. The parents are worried about a slippery slope, but the student believes it is not inevitable. By making a plan to limit screen time, the student is denying the 'unstoppable' part of the argument. They are saying the slope isn't slippery at all.",
+      "expectedResponse": "Students check their reasoning.",
+      "responseType": "none",
+      "keywords": [
+        "no",
+        "plan",
+        "inevitable"
+      ],
+      "action": "Listen to explanation",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Explanation for test item 4.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Answer: No\nA: Get smartphone (Present)\nB: Use social media -> Get distracted (Present)\nC: Bad grades (Present)\nD: Inevitability (ABSENT - The student has a plan)\n\nThis is NOT a slippery slope. The inevitability is denied.",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "teacher": "Let's go back to our first sentence from the school newspaper. 'The principal warned against the new 'open campus' lunch policy, calling it a slippery slope that could lead to students skipping classes and a general decline in academic focus.'",
+      "expectedResponse": "Students listen.",
+      "responseType": "none",
+      "keywords": [
+        "principal",
+        "open campus"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Return to the original context.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The principal warned against the new 'open campus' lunch policy, calling it a slippery slope...",
+          "subtitle": "Back to the Source"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "teacher": "Now that you know what a slippery slope is, what was the principal arguing? What was the small first step he was worried about?",
+      "expectedResponse": "The 'open campus' lunch policy.",
+      "responseType": "contains",
+      "keywords": [
+        "open campus",
+        "policy"
+      ],
+      "action": "Answer question",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Check for comprehension of the term in context.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "What was the principal arguing?\n\nWhat was the 'small first step' he was worried about?",
+          "subtitle": "Let's analyze the sentence."
+        }
+      }
+    },
+    {
+      "id": 30,
+      "teacher": "Exactly. And what was the big, bad outcome he feared? ... A general decline in academic focus. He was arguing that the first small step would lead to a chain of bad events. Great job learning about the term 'slippery slope' today.",
+      "expectedResponse": "A decline in academic focus.",
+      "responseType": "contains",
+      "keywords": [
+        "decline",
+        "academic focus",
+        "grades"
+      ],
+      "action": "Answer question",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": false,
+      "note": "Final check and summary.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Open campus policy\nB: Students skipping classes\nC: Decline in academic focus\n\nThe principal was making a slippery slope argument.",
+          "subtitle": "Lesson Complete!"
+        }
+      }
+    }
+  ]
+}

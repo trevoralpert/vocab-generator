@@ -1,0 +1,695 @@
+{
+  "id": "vocabulary-false-dilemma",
+  "title": "Faultless Vocabulary Instruction: 'False dilemma'",
+  "description": "A vocabulary lesson teaching the word 'false dilemma' using structural precision methods.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of gestures and actions"
+  ],
+  "correctionProcedure": "Remember: A false dilemma is a flawed argument that presents only two choices when more exist. Let's practice the gesture: 'Two Choices' (two fingers), 'False' (shake head), 'More Options Exist' (open hands).",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today we're going to learn a new term from this sentence. Listen: 'The administration's claim that we must either accept the new strict dress code or descend into classroom chaos is a false dilemma...'",
+      "expectedResponse": "Listens to the sentence.",
+      "responseType": "none",
+      "keywords": [
+        "false dilemma",
+        "source"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "note": "Introduce the term in its original context to set the stage.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The administration's claim that we must either accept the new strict dress code or descend into classroom chaos is a false dilemma...",
+          "subtitle": "Source Sentence"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "The term is 'false dilemma'. It's a type of flawed argument you'll see in debates, advertisements, and even everyday conversations. Let's learn how to spot it.",
+      "expectedResponse": "Acknowledges the term.",
+      "responseType": "none",
+      "keywords": [
+        "false dilemma"
+      ],
+      "action": "Listen attentively",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": false,
+      "note": "Clearly state the vocabulary word and its relevance.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "False dilemma",
+          "subtitle": "Today's Vocabulary Term"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "So, what is a false dilemma? A false dilemma is a type of flawed argument that tries to trick you by presenting a situation as if there are only two possible choices, when in reality, there are other options available.",
+      "expectedResponse": "Listens to the definition.",
+      "responseType": "none",
+      "keywords": [
+        "definition",
+        "two choices",
+        "more options"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Provide a clear, student-friendly definition.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A flawed argument that presents a situation as if there are only two choices, when in reality, more options exist.",
+          "subtitle": "Definition: False dilemma"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "For something to be a false dilemma, two things must be true. We'll call this our rule. Part A: The situation is framed as having only two choices. Part B: In reality, more than two viable choices exist. Both parts must be true.",
+      "expectedResponse": "Understands the two-part rule.",
+      "responseType": "none",
+      "keywords": [
+        "rule",
+        "part A",
+        "part B"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": true,
+      "note": "Establish the clear logical rule that will be used for all examples.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: The situation is framed as having only two choices.\nB: In reality, more than two viable choices exist.",
+          "subtitle": "The Rule for False dilemma"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Let's learn a gesture to remember this. Watch me. When it's a false dilemma, they try to make you think your choices are this narrow (hold up index and middle finger horizontally). But that's false (shake head 'no'), because the real options are this wide (open both hands wide, palms up). Now, you do it with me. 'Two choices' (show two fingers), 'False' (shake head), 'More options exist' (open hands).",
+      "expectedResponse": "Performs the gesture correctly with the teacher.",
+      "responseType": "action",
+      "keywords": [
+        "gesture",
+        "two choices",
+        "false",
+        "more options"
+      ],
+      "action": "Observe student",
+      "part": "Step 1: Core Meaning",
+      "linkedToNext": false,
+      "note": "Kinesthetic learning helps internalize the concept.",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "text": "1. Show two fingers ('Two Choices')\n2. Shake head ('False')\n3. Open hands wide ('More Options Exist')",
+          "subtitle": "Gesture Practice"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "Now let's look at some examples that are false dilemmas. Listen to this first one. A politician says in a speech, 'We must either raise taxes significantly or our city's public services will crumble into dust.' My turn to think it through.",
+      "expectedResponse": "Listens to the example.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "politician",
+        "taxes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Start with a clear, modeled positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A politician says, 'We must either raise taxes significantly or our city's public services will crumble into dust.'",
+          "subtitle": "Example 1"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Is this a false dilemma? Yes. Let's check our rule. Part A: Is it framed as only two choices? Yes, raising taxes or total collapse. Part B: Do more than two options actually exist? Yes, the city could also cut spending, seek federal grants, or implement smaller fees. Since it meets both rules, it's a false dilemma.",
+      "expectedResponse": "Understands the analysis.",
+      "responseType": "none",
+      "keywords": [
+        "analysis",
+        "rule",
+        "yes"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Explicitly walk through the two-part rule to demonstrate the thinking process.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? YES (taxes vs. crumble)\nB: More options exist? YES (cut spending, grants, etc.)\n\nResult: It IS a false dilemma.",
+          "subtitle": "Analysis"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Listen to this one. Your friend says, 'You can either come to my party on Saturday night or prove you're not really my friend.' Is this a false dilemma? Get ready to answer 'yes' or 'no'.",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "friend",
+        "party"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Transition to guided practice. Ask for a simple yes/no response first.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Your friend says, 'You can either come to my party on Saturday night or prove you're not really my friend.'",
+          "subtitle": "Example 2: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "What's the answer? ... Yes. This is a false dilemma. It's framed as only two choices: go to the party or be a bad friend. But are there other possibilities? Of course. You might have a family commitment, be sick, or need to study. It fits the rule.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "yes",
+        "analysis"
+      ],
+      "action": "Confirm response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm the correct answer and provide a concise explanation.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? YES (party vs. bad friend)\nB: More options exist? YES (sick, family, study, etc.)\n\nResult: It IS a false dilemma.",
+          "subtitle": "Analysis"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "An advertisement for a car claims, 'You can either drive the new V8 Thunder, or you can be left behind in the slow lane of life.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "advertisement",
+        "car"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Use an example from a different context (media).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "An ad claims, 'You can either drive the new V8 Thunder, or you can be left behind in the slow lane of life.'",
+          "subtitle": "Example 3: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Tell me. ... Yes. It gives you two options: buy their car or be a loser. But are there other options for a fulfilling life and reliable transportation? Absolutely. You could buy a different car, use public transit, or ride a bike. It's a classic false dilemma.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "yes",
+        "analysis"
+      ],
+      "action": "Confirm response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Reinforce the rule with another clear example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? YES (buy car vs. be left behind)\nB: More options exist? YES (other cars, transit, bike)\n\nResult: It IS a false dilemma.",
+          "subtitle": "Analysis"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "During a team meeting, a coach says, 'Alright team, it's simple. Either you commit to practicing every single day, or you give up on your dream of winning a championship.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "example",
+        "coach",
+        "team"
+      ],
+      "action": "Wait for response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": true,
+      "note": "Final positive example to solidify understanding.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A coach says, 'Either you commit to practicing every single day, or you give up on your dream of winning a championship.'",
+          "subtitle": "Example 4: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "What do you think? ... Yes. This is a false dilemma. The coach presents only two paths: daily practice or total failure. But are there other ways to succeed? Yes. The team could practice smarter, focus on nutrition, or adopt a different strategy. It's a false dilemma.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "yes",
+        "analysis"
+      ],
+      "action": "Confirm response",
+      "part": "Step 2: Positive Boundary",
+      "linkedToNext": false,
+      "note": "Confirm and explain, showing the breadth of 'other options'.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? YES (daily practice vs. give up)\nB: More options exist? YES (practice smarter, nutrition)\n\nResult: It IS a false dilemma.",
+          "subtitle": "Analysis"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Now for some non-examples. These are NOT false dilemmas. Listen. A firefighter outside a burning building says, 'The only way to get that person out is to either go through the unstable main door or break through the back window. The other exits are blocked by fire.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "non-example",
+        "firefighter"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Introduce the negative boundary. This example violates rule B.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A firefighter says, 'The only way out is to either go through the unstable main door or break through the back window. The other exits are blocked by fire.'",
+          "subtitle": "Non-Example 1: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "What's the answer? ... No. This is not a false dilemma. Why? It's framed as only two choices, so Part A is present. But are there other viable choices? No, the firefighter says other exits are blocked. Part B is absent. This is a true dilemma, not a false one.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "no",
+        "analysis",
+        "true dilemma"
+      ],
+      "action": "Confirm response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explicitly show which part of the rule is missing (B is absent).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? YES\nB: More options exist? NO (exits are blocked)\n\nResult: It is NOT a false dilemma.",
+          "subtitle": "Analysis (A & ~B)"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "Listen to this one. A career counselor tells a student, 'To prepare for your future, you could consider going to a four-year university, attending a trade school, joining the military, or starting your own business.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "non-example",
+        "counselor"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "This example violates rule A.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A counselor says, 'You could consider a four-year university, trade school, the military, or starting your own business.'",
+          "subtitle": "Non-Example 2: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "Tell me. ... No. This is not a false dilemma. Why? Is it framed as only two choices? No, the counselor lists four options. Part A is absent, so it can't be a false dilemma.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "no",
+        "analysis",
+        "four options"
+      ],
+      "action": "Confirm response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Explicitly show which part of the rule is missing (A is absent).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? NO (four options are given)\nB: More options exist? YES\n\nResult: It is NOT a false dilemma.",
+          "subtitle": "Analysis (~A & B)"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "How about this one? Your parent says, 'For dinner tonight, we have chicken, fish, or pasta.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "non-example",
+        "dinner"
+      ],
+      "action": "Wait for response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "note": "Another clear example that violates rule A.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Your parent says, 'For dinner tonight, we have chicken, fish, or pasta.'",
+          "subtitle": "Non-Example 3: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "What do you think? ... No. This is not a false dilemma. It's just a list of options. It's not framed as only two choices, so Part A is absent. It's just a choice.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "no",
+        "analysis",
+        "list"
+      ],
+      "action": "Confirm response",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": false,
+      "note": "Reinforce that simply presenting choices isn't a false dilemma.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A: Framed as two choices? NO (three options are given)\nB: More options exist? YES\n\nResult: It is NOT a false dilemma.",
+          "subtitle": "Analysis (~A & B)"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "Time to test your understanding. An activist shouts at a rally, 'You are either part of the solution or you are part of the problem!' Is this a false dilemma? Think about the two parts of our rule.",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "activist",
+        "solution",
+        "problem"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Begin the formal test phase. This is a positive example.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "An activist shouts, 'You are either part of the solution or you are part of the problem!'",
+          "subtitle": "Test Question 1: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "What's the answer? ... Yes. This is a false dilemma. Let's check the rule. Is it framed as only two choices? Yes, solution or problem. Do more options exist? Yes, a person can be neutral, uninformed, or involved in a different way. Both parts are present.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "yes",
+        "analysis",
+        "neutral"
+      ],
+      "action": "Confirm response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Provide a clear, rule-based explanation for the answer.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "| Rule Component | Present? | Why?\n|---|---|---|\n| **A: Two Choices?** | Yes | Framed as 'solution' or 'problem'.\n| **B: More Options?** | Yes | One can be neutral, uninformed, etc.\n\n**Answer: Yes, it is a false dilemma.**",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Next one. A doctor tells a patient with a severe allergy, 'You must either carry an EpiPen with you at all times or risk a fatal reaction if you are exposed. There is no third option.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "doctor",
+        "allergy"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "This test item is a negative example (A & ~B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A doctor says, 'You must either carry an EpiPen at all times or risk a fatal reaction. There is no third option.'",
+          "subtitle": "Test Question 2: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "Tell me. ... No. This is not a false dilemma. Let's check. Is it framed as two choices? Yes, carry the pen or risk death. Do more viable options exist? No, medically, there isn't another way to prevent that specific risk. Part B is absent. This is a real, serious choice.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "no",
+        "analysis",
+        "medical"
+      ],
+      "action": "Confirm response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Explain why this is a true dilemma, not a false one.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "| Rule Component | Present? | Why?\n|---|---|---|\n| **A: Two Choices?** | Yes | Framed as 'carry EpiPen' or 'risk death'.\n| **B: More Options?** | No | Medically, no other viable options exist.\n\n**Answer: No, it is not a false dilemma.**",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "A project manager says, 'To finish on time, we can either work late on Thursday, come in for a few hours on Saturday, or simplify the final report. Let's discuss the pros and cons of each.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "manager",
+        "options"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "This test item is a negative example (~A & B).",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A manager says, 'We can work late Thursday, come in Saturday, or simplify the report.'",
+          "subtitle": "Test Question 3: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "What do you think? ... No. This is not a false dilemma. Why? Right away, we can see it's not framed as only two choices. The manager gives three options. Part A is absent.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "keywords": [
+        "no",
+        "analysis",
+        "three options"
+      ],
+      "action": "Confirm response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Focus on the immediate failure to meet rule A.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "| Rule Component | Present? | Why?\n|---|---|---|\n| **A: Two Choices?** | No | The manager clearly presents three options.\n| **B: More Options?** | N/A | Fails on Part A, so it can't be a false dilemma.\n\n**Answer: No, it is not a false dilemma.**",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "teacher": "Last one. A person trying to save money thinks, 'I guess I have to either eat ramen noodles for the rest of the month or I'll go completely broke.' Is this a false dilemma?",
+      "expectedResponse": "Prepares to answer.",
+      "responseType": "none",
+      "keywords": [
+        "test",
+        "money",
+        "ramen"
+      ],
+      "action": "Wait for response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": true,
+      "note": "Final test item, a positive example of internal monologue.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "A person thinks, 'I guess I have to either eat ramen noodles for the rest of the month or I'll go completely broke.'",
+          "subtitle": "Test Question 4: Is this a false dilemma?"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "teacher": "What's the answer? ... Yes. This is a false dilemma. Let's check. Is it framed as two choices? Yes, ramen or being broke. Do more options exist? Absolutely. They could cook other cheap meals, find coupons, or reduce other expenses. Both parts of the rule are met.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "keywords": [
+        "yes",
+        "analysis",
+        "budget"
+      ],
+      "action": "Confirm response",
+      "part": "Step 4: Test Understanding",
+      "linkedToNext": false,
+      "note": "Confirm the final test item with a clear, rule-based explanation.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "| Rule Component | Present? | Why?\n|---|---|---|\n| **A: Two Choices?** | Yes | Framed as 'eat ramen' or 'go broke'.\n| **B: More Options?** | Yes | Many other budgeting/food options exist.\n\n**Answer: Yes, it is a false dilemma.**",
+          "subtitle": "Reasoning"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "teacher": "Let's go back to our original sentence: 'The administration's claim that we must either accept the new strict dress code or descend into classroom chaos is a false dilemma...'",
+      "expectedResponse": "Listens to the sentence again.",
+      "responseType": "none",
+      "keywords": [
+        "source",
+        "dress code",
+        "chaos"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Bring the lesson full circle by returning to the source text.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "The administration's claim that we must either accept the new strict dress code or descend into classroom chaos is a false dilemma...",
+          "subtitle": "Back to the Source"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "teacher": "Now that you're an expert, why is the claim about the dress code a false dilemma? Use our two-part rule to explain.",
+      "expectedResponse": "It presents only two choices (strict code or chaos), but other options exist (like a middle ground).",
+      "responseType": "contains",
+      "keywords": [
+        "two choices",
+        "more options",
+        "middle ground"
+      ],
+      "action": "Wait for response",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": true,
+      "note": "Ask students to apply their new knowledge to the original context.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Why is the claim about the dress code a false dilemma?",
+          "subtitle": "Apply Your Knowledge"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "teacher": "Exactly. It's a false dilemma because it's framed as only two choices: a strict dress code or total chaos. But in reality, other options exist, like finding a middle ground or creating a different kind of policy. Great work today spotting false dilemmas!",
+      "expectedResponse": "Acknowledges understanding.",
+      "responseType": "none",
+      "keywords": [
+        "summary",
+        "middle ground"
+      ],
+      "action": "Listen attentively",
+      "part": "Step 5: Connect to Source",
+      "linkedToNext": false,
+      "note": "Confirm the correct analysis and conclude the lesson.",
+      "isDemo": false,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "It's a false dilemma because it presents only two choices (strict code vs. chaos) when more options exist (a compromise, a different policy).",
+          "subtitle": "Final Analysis"
+        }
+      }
+    }
+  ]
+}
